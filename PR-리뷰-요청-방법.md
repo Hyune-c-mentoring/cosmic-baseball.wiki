@@ -1,3 +1,9 @@
+```
+https://github.com/next-step/nextstep-docs/tree/master/codereview
+
+next-step 의 자료
+```
+
 ## 1. 멘토에게 개인 브랜치를 생성 요청 합니다.
 ![image](https://user-images.githubusercontent.com/55722186/202741094-379fdff6-02cf-49ff-b204-7967b12e5539.png)
 
